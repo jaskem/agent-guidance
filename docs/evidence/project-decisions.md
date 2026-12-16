@@ -22,6 +22,8 @@ Evaluate whether the proposed action advances the accepted capability, removes a
 
 All five progress reports in each run covered the three elements. These explicit scenarios elicited good decisions even on the baseline. They show no measured improvement in overall task success. The directly verifiable improvement is structural. Previously none of the kernel, method router, delegation and recovery entries led to a common project contribution decision procedure. All four now do, and verification refers back to it. The [route test](../../tests/test_project_routes.py) protects those links and the destination. It cannot verify that someone used the procedure.
 
+An independent requirements and quality review of `1536220..4e976d7` found no blocker. It identified a possible ambiguity around repeated measurements. The final wording permits bounded repetitions within a decision-changing measurement. The six earlier trials do not cover this clarification.
+
 ## Field check
 
 At the next real project task, inspect the existing assignment or opening update and final evidence. Can another maintainer see why this task was selected, where the change is consumed, what it changed for the project, and the first unmet condition? For an optional trial, can the reader tell which possible result would have led to a different action and whether the decision was used? Treat a repeated detour or an unsupported completion claim as a failure even if every link and test passes. Use the existing maintenance record and preserve the prior accepted revision for recovery.
