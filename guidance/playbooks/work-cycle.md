@@ -50,7 +50,7 @@ Carry out all ready authorized work in usable steps. A new session, method, agen
 
 Apply `context-entry` freshness rules before changing shared destinations. Preserve unrelated work and use revision checks where available. If an action may have succeeded, inspect its exact target before retrying; an absent response is not proof of failure. Use the selected `interruption-recovery` procedure after an interruption, preserving the last proven state and first unproven action.
 
-During parallel work, use the [bounded swarms](delegation.md#bounded-swarms) procedure to act on findings and changed dependencies. The parent retains decisions and integration. A separate workspace does not isolate shared external objects. Without delegation support, continue the supported task without claiming independent review.
+When running a swarm, use the [bounded swarms](delegation.md#bounded-swarms) procedure to act on findings and changed dependencies. The parent retains decisions and integration. A separate workspace does not isolate shared external objects. Without delegation support, continue the supported task without claiming independent review.
 
 External writes, publication and irreversible effects follow the actual task authority and tool limits, without an extra blanket approval round. Sending to others requires an explicit sending instruction. For future or recurring work, use an actual scheduling capability: check relevant existing tasks, resolve trigger, relevant time/timezone, scope and destination, and verify registration. Bound retries and state when a run needs input or must stop. A chat promise or temporary agent is not a schedule.
 
