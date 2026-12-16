@@ -36,7 +36,7 @@ Use the configured method router to select one primary procedure when needed. Di
 
 Before substantive execution, establish a compact route in the existing work record or working context: requested result, primary method and accepted source/version actually read, triggered subprocedures, observation environment, and useful independent work. Follow each triggered subprocedure before its dependent action; a mention or a catalog entry does not satisfy loading it. Resolve unavailable content from its accepted owner, or leave only the dependent claim open. Revisit the route when scope or evidence changes, not at every tool call.
 
-Assess delegation before serial investigation consumes work that could usefully run independently. Dispatch a bounded research, execution or review assignment when supported, authorized and beneficial; otherwise retain the work with the parent. Use the selected delegation procedure for ownership and integration. Do not manufacture agents for a simple answer or tightly coupled change.
+Assess delegation before serial investigation consumes independent work. When supported, authorized and useful, dispatch a bounded assignment or use [bounded swarms](delegation.md#bounded-swarms) for independent contributions to one outcome. Follow the selected delegation procedure. Keep simple or tightly coupled changes with one agent.
 
 For a decisive uncertainty, perform a bounded investigation, diagnosis or prototype, then return to the requested outcome. For multiple results, order genuine dependencies and retain one coherent assignment. Finish when the next action, evidence needed and permitted effects are clear; complete discovery of every possible later choice is unnecessary.
 
@@ -50,7 +50,7 @@ Carry out all ready authorized work in usable steps. A new session, method, agen
 
 Apply `context-entry` freshness rules before changing shared destinations. Preserve unrelated work and use revision checks where available. If an action may have succeeded, inspect its exact target before retrying; an absent response is not proof of failure. Use the selected `interruption-recovery` procedure after an interruption, preserving the last proven state and first unproven action.
 
-Use useful authorized delegation through the selected `delegation` playbook; the parent retains decisions and integration. A separate workspace does not isolate shared external objects. Without delegation support, continue the supported task without claiming independent review.
+When running a swarm, use the [bounded swarms](delegation.md#bounded-swarms) procedure to act on findings and changed dependencies. The parent retains decisions and integration. A separate workspace does not isolate shared external objects. Without delegation support, continue the supported task without claiming independent review.
 
 External writes, publication and irreversible effects follow the actual task authority and tool limits, without an extra blanket approval round. Sending to others requires an explicit sending instruction. For future or recurring work, use an actual scheduling capability: check relevant existing tasks, resolve trigger, relevant time/timezone, scope and destination, and verify registration. Bound retries and state when a run needs input or must stop. A chat promise or temporary agent is not a schedule.
 
