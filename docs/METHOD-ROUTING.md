@@ -10,6 +10,8 @@ Start from the user's single configured operating guide once per session. Follow
 
 Select from the [catalog](../skills/catalog.json), resolve the accepted distribution/version, and actually load the selected method plus necessary references. Installed, enabled, read, applied and verified are distinct states. If installed copies disagree, compare the canonical source, accepted pin and distribution evidence; modification time alone does not decide precedence. Pause only work dependent on an unresolved source or access gap.
 
+For project tasks apply [project task decisions](../guidance/playbooks/work-cycle.md#project-task-decisions) in the selected work cycle before choosing work or commissioning another trial. Respect the consumer pin.
+
 For substantive work, establish the work-cycle route before execution: result, actually loaded primary method/source, triggered conditional methods, intended observation surface and useful independent assignments. Follow the catalog's conditional routes and accepted external reference supplements only when their trigger is present, loading the target before its dependent technical decision. When work changes, re-evaluate the affected route. At closure, reconcile applied methods, decisions/checks, integrated agents and observed evidence at the existing work owner. A missing required branch remains an explicit gap; a checked box is not proof of application.
 
 ## Select the work
