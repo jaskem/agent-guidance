@@ -10,6 +10,26 @@ Identify the outcome, scope, existing permission and intended destination. Reuse
 
 Follow `context-entry` for the relevant sources, owners, versions and current state. Resolve available facts before asking; ask only when an unresolved choice materially changes the action, destination or acceptance. Prepare independent work so a necessary decision concerns a concrete result. Finish with an observable acceptance condition and its actual owner, or the precise missing fact.
 
+### Project task decisions
+
+For every project task, including follow-ups and delegated work, the lead must be able to say **what will become possible, which accepted obligation will be met, or which necessary decision will change if we do this now?** Use the current request, authoritative project goal, next accepted milestone, relevant decisions and actual state. Reuse these while valid. A ticket title, a prior suggestion or the last successful test alone cannot select the next task.
+
+Make the choice visible before substantial work in the existing plan, assignment or first progress update. One line can connect the milestone, current gap, chosen change and acceptance observation. Reuse an accurate entry. Recheck at task boundaries, including within a single conversation.
+
+Apply three responsibilities even when one person holds them. Load relevant specialist guidance for material judgments. No separate role reports or fixed team are needed.
+
+- **Product lead** identifies who needs what outcome, the first unmet condition on the agreed delivery path and why this task takes precedence. If we skip it, what concrete capability, obligation or decision is blocked? Prefer closing that gap over accumulating easier work.
+- **Technical lead** traces the change to its real consumer, existing responsibility boundary and applicable architecture or reuse decision. Use the supported path. Reject sample-only fixes and speculative frameworks as substitutes for delivery. A parallel path needs a real requirement and a plan for integration or retirement. Reopen settled decisions only on a changed requirement, material contradiction or new evidence. Escalate a real conflict instead of quietly replacing an agreement.
+- **Quality lead** names an observation that distinguishes the promised improvement from the current state, including what could still pass if the real path were broken. Keep required acceptance, safety, regression and recovery checks even when they add no feature.
+
+**Choose or redirect.** For discretionary work, proceed only with a direct contribution, a necessary prerequisite with a named dependent step, or a required check. If none applies, drop the detour and take the highest-priority ready contribution within authority. Preserve explicit assignments, including research, maintenance and prototype-only requests. Surface material conflicts with their consequences. When the goal or decision source is unavailable, pause only choices that depend on it and continue independently authorized work.
+
+**Before an optional experiment**, name the unresolved decision, what existing evidence lacks, how different observations would change the next action and when to stop. If both answers lead to the same action, take that action. Prefer a discriminating check on the real path. Include bounded repetitions needed to resolve measurement uncertainty in the experiment's stopping rule. Start another experiment only if a distinct risk, input class, changed condition or improved method can still resolve the decision. Another passing example alone is insufficient. An inconclusive result without such a route is a named blocker. Once answered, apply the result and continue authorized delivery in the same assignment. Respect a request limited to the experiment itself.
+
+**At a handoff, new work choice or material change of direction**, compare the actual result to the original gap before continuing or accepting a worker's output. Stop a branch that no longer contributes. If another round would leave the same gap and decision, switch to integration or a different justified approach. If neither is possible, name the exact blocker and who can resolve it. Continue other ready work. Do not silently substitute a smaller goal.
+
+**Report the difference** in the existing task update or handoff. State the previous limit, what now works on the intended path with its evidence, and the next unmet condition and action if any. Distinguish an enabling decision, prerequisite or test from delivered capability. Say when capability has not advanced. Reconcile stale next steps with verified state at the existing owner. A short sentence or existing fields suffice. No new tracker, score or per-command log.
+
 ## 2. Choose a proportionate route
 
 Use the configured method router to select one primary procedure when needed. Direct answers and host-capability-only operations are valid routes. Load the selected method and only relevant roles/references; names or installation alone do not establish use. Use the supported artifact, app, data or scheduling capability for the requested output. Do not route non-software work through development merely to give it a method.
@@ -36,7 +56,7 @@ External writes, publication and irreversible effects follow the actual task aut
 
 ## 4. Verify and repair the result
 
-Check both requested acceptance and applicable quality: factual support, preserved content and user choices, usable output, and relevant failure/recovery behavior. Match evidence to the claim and exact resulting state, including unsaved or uncommitted changes when relevant. Use independent review when it materially improves assurance, not as a universal gate. Read findings, repair valid issues within scope and repeat checks affected by the repair or new evidence.
+For project work, apply [project task decisions](#project-task-decisions) to the combined result before claiming progress. Check both requested acceptance and applicable quality: factual support, preserved content and user choices, usable output, and relevant failure/recovery behavior. Match evidence to the claim and exact resulting state, including unsaved or uncommitted changes when relevant. Use independent review when it materially improves assurance, not as a universal gate. Read findings, repair valid issues within scope and repeat checks affected by the repair or new evidence.
 
 For rendered or interactive acceptance, load the selected visual-verification playbook when available. Identify the actual target runtime and the user's preferred available environment before choosing a surface. A convenient cloud preview cannot establish behavior on a different native runtime. If one runner fails, check the supported relevant alternatives before declaring visual work blocked.
 

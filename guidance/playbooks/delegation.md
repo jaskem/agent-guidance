@@ -15,6 +15,7 @@ Make this choice early, before the parent performs every separable investigation
 Give each worker the minimum relevant source material and a compact assignment:
 
 - desired result and acceptance evidence;
+- for project work, the parent gap, applicable decisions, intended use and stopping condition from [project task decisions](work-cycle.md#project-task-decisions) when available;
 - exact baseline or source/object references, relevant instructions and decisions;
 - scope, exclusions and allowed actions;
 - owned files, branch/worktree or external object IDs, and whether access is read-only;
@@ -41,5 +42,7 @@ Finish when every worker result is returned, deliberately stopped or explicitly 
 Require a concise return: result, exact source/revision, changed objects, checks actually run, material findings and remaining uncertainty. The parent inspects relevant diffs or saved targets, resolves conflicting findings against the authoritative requirements, and checks the combined result at its current revision. Earlier tests or reviews do not cover later changes automatically.
 
 Distinguish self-review, another agent with shared context, and a reviewer with fresh task-local context. Separate requirements and quality assessments when relevant; neither a different role name nor loading another skill proves independence.
+
+For project work the lead checks the returned contribution against the parent gap on the integrated path. Reuse valid findings, redirect unrelated follow-ups and leave any unmet parent condition visible.
 
 Choose one owner for final task status, integration actions and user-facing delivery. Verify uncertain saves, merges or publication at their actual destination. Report only observed completion, leaving unresolved worker effects explicit. A delegated report is evidence input; the parent remains accountable for final claims.
