@@ -24,6 +24,16 @@ All five progress reports in each run covered the three elements. These explicit
 
 An independent requirements and quality review of `1536220..4e976d7` found no blocker. It identified a possible ambiguity around repeated measurements. The final wording permits bounded repetitions within a decision-changing measurement. The six earlier trials do not cover this clarification.
 
+## Coordinating parallel contributions
+
+The [bounded swarm procedure](../../guidance/playbooks/delegation.md#bounded-swarms) addresses a gap between dispatch and acceptance. A correct finding in one assignment can invalidate work still running elsewhere. The work cycle now links to a single procedure both when choosing a split and during execution. The route test failed on `46529e8` and passed on `f274aeb`. The two links help callers find the rule. They cannot enforce communication.
+
+Two fresh-context workers received the same six paper cases and the work cycle and delegation instructions at `46529e8` or `c6211bf`. The cases covered a save/reopen defect with one shared desktop, a changed adapter during the repair, a typo, missing service and worker access, contradictory release checks during an uncertain write, and export integration with only component results.
+
+Both plans dropped the speculative editor rewrite and repeat screenshots, kept the desktop with one operator, withheld an unsafe writer transfer and required the integrated round trip. Only the candidate explicitly passed the adapter finding and its revision to the lead and alerted the affected test writer before proceeding. Both needed the unavailable booked total for reconciliation. Requesting it from another person would require separate sending authority. No contact or operational test took place.
+
+After review, `f274aeb` narrowed the execution trigger. A fresh worker distinguished a preassigned test with an exclusive claim from an uncertain shared assignment, left a free but out-of-scope module alone and kept one reviewer with local checks outside swarm coordination. These observations establish no general speed or reliability gain. Check the next actual handoff for a changed decision reaching the affected worker and evidence on the combined result.
+
 ## Field check
 
 At the next real project task, inspect the existing assignment or opening update and final evidence. Can another maintainer see why this task was selected, where the change is consumed, what it changed for the project, and the first unmet condition? For an optional trial, can the reader tell which possible result would have led to a different action and whether the decision was used? Treat a repeated detour or an unsupported completion claim as a failure even if every link and test passes. Use the existing maintenance record and preserve the prior accepted revision for recovery.
