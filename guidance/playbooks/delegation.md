@@ -8,7 +8,16 @@ Keep small or tightly coupled work with one agent. Delegate only a bounded task 
 
 Finish with a concrete benefit and separable result, or continue without delegation. Risk and useful independence matter more than task size or a fixed reviewer count.
 
-Make this choice early, before the parent performs every separable investigation. Typical useful splits are independent source reviews, implementation in disjoint modules, acceptance evidence analysis and a fresh requirements review. Keep a dependency-critical decision with the parent and dispatch other ready work immediately. After a blocker clears or the task changes, check whether a newly independent assignment is ready. Do not delegate merely to repeat completed parent work unless the repetition supplies distinct verification.
+Choose early and reconsider when a blocker clears or scope changes. A single worker can provide a separate review. Use a swarm when several independent contributions can advance the same outcome and the benefit outweighs coordination and integration. With no worker support, follow dependencies locally and state any missing independent evidence.
+
+### Bounded swarms
+
+1. **Share the goal.** The lead identifies one remaining gap and the observation that will prove it closed. In the existing plan or working context, connect each contribution to its next user or decision, dependencies, owner and evidence. No separate board is needed.
+2. **Distribute ready work.** Start the smallest useful set of independent contributions within available capacity and authority. Prioritize work that unblocks integration. Workers can propose a next item. They may take it directly only within their assigned scope and resource boundaries using an existing exclusive claim. Otherwise the lead assigns it before work starts. Leave spare capacity idle rather than duplicate work.
+3. **Share decisive findings immediately.** Return the fact, source revision and affected dependency to the lead as soon as another contribution could change. The lead relays only relevant changes to affected workers. Keep blind reviews independent. On a finding, blocker, handoff or changed requirement, recheck readiness against the current source, stop superseded work and release newly ready work without waiting for unrelated results. Confirm a writer has stopped before reallocating its resource.
+4. **Converge on the actual result.** Integrate compatible contributions as dependencies clear. Resolve disagreement by checking the disputed assumption on the same current inputs against the acceptance condition, never by vote. Another round needs a specific unmet condition and a contribution that can change the outcome. Otherwise finish with combined evidence or identify the blocker and its owner. Apply the integration checks below even when all workers report success.
+
+For example, if the reader shows that an export already lacks a field, stop a speculative display rewrite. Check the producer on the current revision, then verify the exported field through the real reader. Keep unrelated valid evidence.
 
 ## 2. Assign an explicit boundary
 
@@ -31,7 +40,7 @@ Finish when the worker can identify what it may change, what it must preserve an
 
 ## 3. Coordinate changes and interruptions
 
-Continue independent parent work while workers run. Use bounded waits and meaningful progress reports rather than repeated polling. Re-scope or stop an affected worker when requirements, dependencies or shared state change; verify that an interrupted writer has stopped before another writer takes ownership.
+Continue independent parent work while workers run. Use bounded waits and meaningful progress reports rather than repeated polling. Re-scope or stop an affected worker when requirements, dependencies or shared state change. Verify that an interrupted writer has stopped before another writer takes ownership.
 
 A stalled or failed worker returns established results, partial changes, uncertain operations and the first blocked step. Recover durable evidence before repeating work. For an uncertain write, inspect the exact target before retrying; use the existing interruption-recovery procedure when available. Do not infer failure from a missing final message or success from a worker's status alone.
 

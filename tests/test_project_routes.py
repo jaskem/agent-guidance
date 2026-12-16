@@ -1,4 +1,4 @@
-"""Exercise navigation to the shared task decision procedure, never agent judgment."""
+"""Exercise navigation between playbooks, never agent judgment."""
 from pathlib import Path
 import re
 import unittest
@@ -8,6 +8,16 @@ CYCLE = ROOT / "guidance/playbooks/work-cycle.md"
 
 
 class ProjectRouteTests(unittest.TestCase):
+    def test_swarm_route_before_dispatch_and_during_execution(self):
+        target = CYCLE.with_name("delegation.md")
+        heading = "### Bounded swarms"
+        self.assertEqual(target.read_text(encoding="utf-8").splitlines().count(heading), 1)
+        cycle = CYCLE.read_text(encoding="utf-8")
+        for section in ("Choose a proportionate route", "Execute ready work"):
+            with self.subTest(section=section):
+                body = cycle.split(section + "\n", 1)[1].split("\n## ", 1)[0]
+                self.assertIn("](delegation.md#bounded-swarms)", body)
+
     def test_project_decisions_are_reachable(self):
         heading = "### Project task decisions"
         sections = CYCLE.read_text(encoding="utf-8").splitlines()
