@@ -21,6 +21,8 @@ Classify relevant work as established, possibly completed but unconfirmed, or no
 
 Use [handoff record](references/record.md). Link existing plans, decisions, commits, artifacts and checks instead of copying their contents. Preserve active worker ownership and in-flight effects; confirm a writer has stopped before handing its resource to another agent. Include the first unproven action and any prerequisite that actually blocks it. Retain explicit user scope limits and meaningful rejected alternatives.
 
+On resume, compare the current request, revision and local changes with the evidence recorded before interruption. Preserve valid checks, reopen affected criteria and continue at the first unverified step. Check uncertain writes at their destination before repeating them.
+
 ## 3. Save or continue
 
 Prepare a durable record at the verified project checkpoint/task owner, which may be Notion even when code lives in a repository. A chat response can be the requested handoff, but do not claim durable external storage unless it succeeded. Link evidence at its source and update the existing task; do not create a second ledger.

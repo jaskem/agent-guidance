@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review a code change against its originating requirements and repository quality rules using a fixed comparison. Use for requested PR, branch or implementation review. Exclude ordinary explanation and unchanged codebase surveys.
+description: Review a code change against its originating requirements and repository quality rules using a fixed comparison. Use for automatic self-review before delivering an implementation and for requested PR or branch reviews. Exclude ordinary explanation and unchanged codebase surveys.
 ---
 
 # Code review
@@ -15,7 +15,7 @@ Read the applicable router and originating requirements, accepted decisions and 
 
 ## 2. Review two independent questions
 
-Use [review axes](references/axes.md). Requirements review checks missing, incorrect and unrequested behavior. Quality review checks correctness, maintainability and applicable repository rules. Inspect the real call paths and existing tests; passing tests are evidence for their cases, not proof the requirements are met.
+Use [review axes](references/axes.md). Requirements review checks missing, incorrect and unrequested behavior. Quality review checks correctness, maintainability and applicable repository rules. For self-review, challenge the final result without waiting for feedback. Try a concrete counterexample, account for every requested outcome including later corrections, and compare the design with the simplest viable alternative. Remove needless machinery through the authorized execution workflow only when the simpler approach preserves the contract and reduces maintenance cost. Inspect the real call paths and existing tests; passing tests are evidence for their cases, not proof the requirements are met.
 
 Use available agents on your own initiative when this method calls for separate work or when bounded independent work or review would improve the result; no explicit user request is needed. Follow the routed delegation rules. Give each worker the relevant source, question, allowed actions, owned objects and expected evidence; keep one writer per shared object and verify the combined result in the parent. Use the actual host capabilities and model/fork rules. If agents are unavailable, continue supported work without claiming an independent review. Choose a separate fresh-context review for an important independent question, not merely because a diff is large. Supply raw evidence rather than expected findings. Assess both review axes even with one reviewer; distinguish self-review, shared-context agent review and a genuinely fresh-context review.
 

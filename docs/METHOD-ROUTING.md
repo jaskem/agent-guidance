@@ -31,7 +31,7 @@ Choose by the promised outcome and current uncertainty, not a keyword or availab
 | Build an editorial HTML narrative, step-driven web story or motion film | [visual-storytelling](../skills/visual-storytelling/SKILL.md) | Requested rendered narrative and appropriate interaction/export evidence |
 | Diagnose or define a reusable cross-medium identity system | [design-brand-system](../skills/design-brand-system/SKILL.md) | Inspectable identity rules, applications, asset ownership and tested reuse limits |
 | Design or repair substantial interactive animation | [motion-design](../skills/motion-design/SKILL.md) | Purposeful observed state transitions, interruption/reversal and reduced-motion evidence |
-| Review code, a branch or a PR | [code-review](../skills/code-review/SKILL.md) | Requirements and quality assessed against the complete relevant change |
+| Self-review an implementation before delivery or review a branch or PR | [code-review](../skills/code-review/SKILL.md) | Requirements and quality assessed against the complete relevant change |
 | Repair source ownership or project navigation | [maintain-project-context](../skills/maintain-project-context/SKILL.md) | Verified owners, current links and explicit coverage gaps |
 | Resume or hand off interrupted work | [handoff](../skills/handoff/SKILL.md) | Proven state and first unproven authorized action identified |
 | Learn a concept, codebase or workflow | [teach](../skills/teach/SKILL.md) | Verified explanation/example; understanding claimed only if observed |

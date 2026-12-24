@@ -25,6 +25,8 @@ Define data invariants, batch boundaries, retry/idempotence behavior, committed 
 
 ## 4. Exercise and execute the authorized transition
 
+For authorized code changes load evidence-driven-development, including its final review and repair step. Keep migration-specific compatibility and recovery checks here. A transition plan alone does not authorize implementation.
+
 For a plan, produce concrete steps and checks without mutating consumer data. For execution, rehearse relevant conversion and recovery on representative disposable data where practical, then migrate a bounded consumer or data slice. Verify behavior and data against the agreed invariants before extending the change. Check effects and values, not just counts or command exit status.
 
 Exercise interruption and repeat execution at the meaningful write boundary. On an uncertain write result, inspect durable state before retrying. Preserve needed backups or original artifacts under the existing retention policy. Stop dependent work when compatibility or recovery fails, record the current state and continue only independent authorized work. Use prepare-release for the actual distribution boundary rather than treating a migration rehearsal as a release.

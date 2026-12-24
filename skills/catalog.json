@@ -11,7 +11,7 @@
     {
       "name": "evidence-driven-development",
       "path": "skills/evidence-driven-development",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "allow_implicit_invocation": true,
       "conditional_routes": [
         {
@@ -39,7 +39,7 @@
     {
       "name": "maintain-agent-instructions",
       "path": "skills/maintain-agent-instructions",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "allow_implicit_invocation": true
     },
     {
@@ -63,13 +63,13 @@
     {
       "name": "code-review",
       "path": "skills/code-review",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "allow_implicit_invocation": true
     },
     {
       "name": "handoff",
       "path": "skills/handoff",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "allow_implicit_invocation": true
     },
     {
@@ -133,7 +133,7 @@
     {
       "name": "implement-spec",
       "path": "skills/implement-spec",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "allow_implicit_invocation": true,
       "dependencies": [
         "evidence-driven-development",
@@ -231,8 +231,14 @@
     {
       "name": "deprecation-and-migration",
       "path": "skills/deprecation-and-migration",
-      "version": "1.0.0",
-      "allow_implicit_invocation": true
+      "version": "1.1.0",
+      "allow_implicit_invocation": true,
+      "conditional_routes": [
+        {
+          "to": "evidence-driven-development",
+          "when": "An authorized transition changes code"
+        }
+      ]
     },
     {
       "name": "ci-cd-and-automation",
