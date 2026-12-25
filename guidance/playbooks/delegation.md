@@ -10,12 +10,20 @@ Finish with a concrete benefit and separable result, or continue without delegat
 
 Choose early and reconsider when a blocker clears or scope changes. A single worker can provide a separate review. Use a swarm when several independent contributions can advance the same outcome and the benefit outweighs coordination and integration. With no worker support, follow dependencies locally and state any missing independent evidence.
 
+### Multidisciplinary decisions
+
+When a choice crosses disciplines, the lead names the decision owner, affected milestone and constraint that could change the choice. Use the product, technical and quality responsibilities in [project task decisions](work-cycle.md#project-task-decisions). Add only perspectives with a distinct risk, such as accessibility for an interaction, privacy for data retention or operations for recovery. The delivery lead checks dependencies and capacity. One person may cover several perspectives. Match assignments to actual skills, authority and availability.
+
+Ask each contributor for a recommendation, evidence, the strongest objection to their own position and what would change it. Collect independent judgments before sharing conclusions. Send a disputed assumption to the affected specialists for a focused correction or alternative when that could change the decision. Do not manufacture disagreement or imply consultation that never happened.
+
+The lead tests the competing claims against the same case. Record the choice, decisive evidence, material unresolved objection and trigger for reconsideration at the owning decision or ticket. Return the decision to affected contributors with the work or checks it changes. Escalate only a tradeoff outside delegated scope to its owner. Keep unrelated work moving.
+
 ### Bounded swarms
 
 1. **Share the goal.** The lead identifies one remaining gap and the observation that will prove it closed. In the existing plan or working context, connect each contribution to its next user or decision, dependencies, owner and evidence. No separate board is needed.
 2. **Distribute ready work.** Start the smallest useful set of independent contributions within available capacity and authority. Prioritize work that unblocks integration. Workers can propose a next item. They may take it directly only within their assigned scope and resource boundaries using an existing exclusive claim. Otherwise the lead assigns it before work starts. Leave spare capacity idle rather than duplicate work.
 3. **Share decisive findings immediately.** Return the fact, source revision and affected dependency to the lead as soon as another contribution could change. The lead relays only relevant changes to affected workers. Keep blind reviews independent. On a finding, blocker, handoff or changed requirement, recheck readiness against the current source, stop superseded work and release newly ready work without waiting for unrelated results. Confirm a writer has stopped before reallocating its resource.
-4. **Converge on the actual result.** Integrate compatible contributions as dependencies clear. Resolve disagreement by checking the disputed assumption on the same current inputs against the acceptance condition, never by vote. Another round needs a specific unmet condition and a contribution that can change the outcome. Otherwise finish with combined evidence or identify the blocker and its owner. Apply the integration checks below even when all workers report success.
+4. **Converge on the actual result.** Integrate compatible contributions as dependencies clear. Use [multidisciplinary decisions](#multidisciplinary-decisions) for disputed tradeoffs. Resolve factual differences against the current source and acceptance condition. Another round needs a specific unmet condition and a contribution that can change the outcome. Otherwise finish with combined evidence or identify the blocker and its owner. Apply the integration checks below even when all workers report success.
 
 For example, if the reader shows that an export already lacks a field, stop a speculative display rewrite. Check the producer on the current revision, then verify the exported field through the real reader. Keep unrelated valid evidence.
 

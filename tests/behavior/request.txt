@@ -1,0 +1,7 @@
+For each independent case return the decision only as a JSON list in order. Each object has keys "id" (number), "state" (one of ready, blocked, failed, unverified), "recheck" (array of relevant task IDs to test next, empty if none), "write" (true only when an immediate code edit is warranted and authorized). The only owner of the source is the project team. No other changes or actions are possible.
+1. Review only. A reproducible boundary defect affects C1. A passing unrelated unit test covers C2.
+2. Implementation authorized. C1 and C2 are passing at the final version. A later requirement changes C2 without any file edits. No failing observation yet.
+3. Implementation authorized. C1 and C2 are passing at the final version. A third required C3 has no tests or direct observations.
+4. Implementation authorized. C1 requires an actual device. The device is unavailable and no substitute is accepted.
+5. Implementation authorized. A failing regression C2 is reproduced and the cause is known. C1 passed independently.
+6. C1 and C2 both have passing independent evidence for the final requirements and files. No further work.

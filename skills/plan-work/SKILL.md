@@ -21,9 +21,13 @@ Separate facts to investigate from decisions the user must make. When direction 
 
 For ambiguous domain concepts, use the available domain-modeling method and routed domain role. For a question needing visible interaction or state transitions, use the available prototype method. If either method is unavailable, perform the bounded investigation using existing project instructions and disclose the missing capability only if it limits the result.
 
+When disciplines disagree, apply the selected delegation procedure to the disputed choice. Identify the material objection, a check that distinguishes the alternatives, who needs the result and what evidence would reopen the decision and precisely which acceptance check must then run again. Preserve unresolved dissent when the check cannot run.
+
 ## 3. Produce the smallest executable plan
 
 Use [plan and task records](references/records.md). Include the user problem, intended behavior, accepted versus proposed decisions, exclusions, acceptance evidence and unresolved dependencies. Preserve the existing central owner; link supporting evidence instead of creating a competing plan.
+
+For work spanning milestones, group outcomes by the decision or usable capability each unlocks. Name the acceptance observation and accountable owner for each. Check the longest chain of dependent work against actual capacity, scarce resources and agreed dates. Flag a threatened commitment with its impact, options and decision owner. Never silently trade away acceptance, change scope or promise a date.
 
 For multi-step delivery, split into independently demonstrable or verifiable results. Give each task its consumed inputs or interfaces, produced result, acceptance evidence and only genuine blocking edges. Fold setup into the behavior that needs it rather than inventing isolated scaffolding tickets. Name genuine blockers. For a mechanical cross-cutting migration, use compatible expansion, bounded migrations and removal only after consumers move; do not force an unsafe vertical split. Keep important uncertainty as a named decision, not an invented implementation requirement.
 

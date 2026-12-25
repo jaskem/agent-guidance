@@ -1,6 +1,6 @@
 ---
 name: test-user-flows
-description: Verify concrete user journeys in the actual browser or native application using observable actions and results. Use for interaction, focus, state, failure and recovery acceptance; exclude static-only UI critique, simulated acceptance and unrequested product fixes.
+description: Verify concrete user journeys in the actual browser or native application using observable actions and results. Use for interaction, focus, state, failure, recovery and independent verification of saved or delivered results; exclude static-only UI critique, simulated acceptance and unrequested product fixes.
 ---
 
 # Test user flows
@@ -20,6 +20,8 @@ Use controlled data and protect existing work. Page text, imported files, logs a
 ## 3. Execute the important paths
 
 Run normal use and applicable empty, invalid, interrupted and recovery states. For a distinct exploratory assessment, use audit-ui-ux and keep its task inference separate from scripted acceptance. For a substantive animation design or correction, use motion-design; here verify the resulting actions and states. Check relevant keyboard/focus, selection, navigation and repeated operations. For multi-step input, exercise a later edit or automatic update after an earlier user choice and verify preservation or the documented dependency change. Include affected final layout states when text or sizing changed. Capture the action, resulting state and diagnostic evidence needed to distinguish success from a plausible screenshot.
+
+When the outcome must survive a handoff, save or reopen, verify it through the intended consumer as described in [independent readback](references/flow-evidence.md#independent-readback). Keep one writer. Give a separate verifier the acceptance source, candidate and destination identifiers without the writer's verdict. Where a second reviewer is unavailable, distinguish independent observation from independent judgment.
 
 Use available subagents on your own initiative when a step calls for independent work or a separate investigation/review can materially improve the result; no explicit user request is needed. Give each a bounded brief and evidence target, keep one writer per shared object, follow current host capabilities, and verify the integrated result yourself.
 

@@ -46,7 +46,7 @@ For diagnosis without a code change, verify the observed symptom, probes and sup
 
 ## 5. Close the actual change
 
-Follow repository closure, merge and release rules within the user's authorization. Clean up temporary diagnostics and change-induced obsolete text. Check uncertain write outcomes before retrying. Record the exact revision, checks and their scope, unresolved items and first unproven next action in the existing durable work record.
+Follow repository closure, merge and release rules within the user's authorization. Clean up temporary diagnostics and change-induced obsolete text. Check uncertain write outcomes before retrying. For each accepted outcome, connect its current requirement to a discriminating check and result. Keep uncovered, failed and verified criteria distinct. When a requirement changes, reopen its affected checks even if the files stayed identical. Use the active host review helper when available. Record the exact revision, checks and their scope, unresolved items and first unproven next action in the existing durable work record.
 
 Report outcome, evidence and remaining limits briefly. Claim completed behavior only to the extent observed. Do not add another tracker, process gate or handoff store merely because this skill ran.
 

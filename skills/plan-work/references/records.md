@@ -4,7 +4,7 @@ Scale detail to the work. Reuse equivalent existing fields rather than adding a 
 
 A plan records outcome; existing accepted constraints; proposed choices clearly labelled; observable acceptance; exclusions; unresolved questions and the next safe action. Cite the current source and revision for consequential facts.
 
-A task records one delivered behavior or resolved question, acceptance evidence, true blockers, source plan and owner. Reference actual issue identifiers only after creation succeeds. Keep parent state unchanged unless completion is independently established and updating it is within scope.
+Connect each ticket to its milestone when one exists. Record one delivered behavior or resolved question, acceptance evidence, true blockers, source plan, owner and priority rationale. Respect agreed priorities. Among equally urgent options, prefer the dependency that unlocks delivery or exposes a consequential uncertainty soonest. Identify what waits and why. Keep requested additions outside the agreed scope until accepted. Reference actual issue identifiers only after creation succeeds. Keep parent state unchanged unless completion is independently established and updating it is within scope.
 
 Prefer one coherent end-to-end behavior to separate UI, storage and validation tickets that each produce unusable fragments. A research or decision task is legitimate when it resolves a named blocker. Do not turn every small implementation action into a ticket.
 
